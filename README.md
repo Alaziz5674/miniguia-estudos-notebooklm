@@ -4,9 +4,11 @@ Eu fui indicado para falar sobre esse tema numa organização de jovens
 
 Para isso tive que user duas fontes de livros recomendados para isso:
 https://drive.google.com/file/d/1tGx1crt36M1TbchcRhua6NPLhfGck8io/view
+
 coletânea Inteligência Emocional: Empatia da Harvard Business Review
 
 https://drive.google.com/file/d/14-erepqBcE-lgyYlAusaWS7XCWBjd-No/view
+
 Empatia Assertiva
 
 Para obter o que eu queria das fontes usei o seguinte prompt. 
@@ -15,4 +17,5 @@ O tema será apresentado para um grupo de jovens cristão, quero uma abordagem p
 Tenha liberdade que estruturar da tua forma seguindo sem deixar de lado os pontos que fiz referencia.
 
 Abaixo parilho o link dos resultados daqui que estarei apresentando.
+
 https://notebooklm.google.com/notebook/d80b3eb9-24df-432f-b717-6cd57f2d8873
